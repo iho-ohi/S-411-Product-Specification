@@ -1,0 +1,14 @@
+[[sec-frequencyofLeadsorFractures]]
+=== Frequency of Leads or Fractures
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "integer"%}
+{%assign g_def = "ICERFQ indicates the frequency of leads or fractures in number per nautical mile."%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+|===
+----

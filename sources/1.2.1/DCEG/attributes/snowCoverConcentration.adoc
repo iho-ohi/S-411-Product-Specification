@@ -1,0 +1,26 @@
+[[sec-snowCoverConcentration]]
+=== Snow Cover Concentration
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "enumeration"%}
+{%assign g_def = "ICESCN indicates the concentration (aerial coverage) of snow in tenths."%}
+{%for p1 in context.packages%}{%for p2 in p1.packages%}{%for e in p2.enums%}
+{%if e.name == "snowCoverConcentration"%}
+{%assign g_found = true%}
+{%if e.values.size != 13%}MODEL MISMATCH {{e.name}}: model {{e.values.size}} vs published 13{%endif%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+
+{%for v in e.values%}
+. {%if v.initial.size == 1%}0{%endif%}{{v.initial}} +
+[underline]#**IHO Definition**# :{{v.name}}
+
+{%endfor%}|===
+{%endif%}
+{%endfor%}{%endfor%}{%endfor%}
+{%if g_found == false%}MODEL MISMATCH: snowCoverConcentration not found in the EA model{%endif%}
+----

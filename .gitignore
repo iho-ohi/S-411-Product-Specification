@@ -1,0 +1,17 @@
+_site/
+releases/
+_data/
+.cache/
+vendor/
+.bundle/
+relaton/
+*.err.html
+*.asciidoc.log.txt
+*.presentation.xml
+sources/**/document.rxl
+sources/**/document.html
+sources/**/document.xml
+sources/**/document.xml.abort
+.claude/
+branding/
+sources/**/document.pdf

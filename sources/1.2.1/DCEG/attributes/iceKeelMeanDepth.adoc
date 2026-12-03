@@ -1,0 +1,14 @@
+[[sec-iceKeelMeanDepth]]
+=== Ice Keel Mean Depth
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "integer"%}
+{%assign g_def = "Indicates the mean depth of ice keels in decimetres."%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+|===
+----

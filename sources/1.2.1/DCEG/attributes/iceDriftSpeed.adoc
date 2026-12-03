@@ -1,0 +1,14 @@
+[[sec-iceDriftSpeed]]
+=== Ice Drift Speed
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "real"%}
+{%assign g_def = "ICEDSP describes the speed in knots at which an ice mass is traveling."%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+|===
+----

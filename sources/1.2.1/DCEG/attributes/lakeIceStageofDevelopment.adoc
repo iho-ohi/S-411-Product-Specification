@@ -1,0 +1,26 @@
+[[sec-lakeIceStageofDevelopment]]
+=== Lake Ice Stage of Development
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "enumeration"%}
+{%assign g_def = "Lake Ice Stages of Development describe the ages and thicknesses of lake ice. ('So, Sa, Sb, Sc and Sd')"%}
+{%for p1 in context.packages%}{%for p2 in p1.packages%}{%for e in p2.enums%}
+{%if e.name == "lakeIceStageOfDevelopment"%}
+{%assign g_found = true%}
+{%if e.values.size != 7%}MODEL MISMATCH {{e.name}}: model {{e.values.size}} vs published 7{%endif%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+
+{%for v in e.values%}
+. {%if v.initial.size == 1%}0{%endif%}{{v.initial}} +
+[underline]#**IHO Definition**# :{{v.name}}
+
+{%endfor%}|===
+{%endif%}
+{%endfor%}{%endfor%}{%endfor%}
+{%if g_found == false%}MODEL MISMATCH: lakeIceStageofDevelopment not found in the EA model{%endif%}
+----

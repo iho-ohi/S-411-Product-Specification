@@ -1,0 +1,14 @@
+[[sec-iceRidgeMaximumHeight]]
+=== Ice Ridge Maximum Height
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "integer"%}
+{%assign g_def = "ICERMT indicates the maximum height of ice ridge(s) in decimetres."%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+|===
+----

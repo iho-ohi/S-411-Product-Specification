@@ -1,0 +1,26 @@
+[[sec-directionofSastrugi]]
+=== Direction of Sastrugi
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "enumeration"%}
+{%assign g_def = "ICEDOS indicates the bearing of a sastrugi.  Sastrugi are sharp, irregular ridges formed on a snow surface by wind erosion and deposition. On mobile floating ice the ridges are parallel to the direction of the wind at the time they were formed."%}
+{%for p1 in context.packages%}{%for p2 in p1.packages%}{%for e in p2.enums%}
+{%if e.name == "directionOfSastrugi"%}
+{%assign g_found = true%}
+{%if e.values.size != 11%}MODEL MISMATCH {{e.name}}: model {{e.values.size}} vs published 11{%endif%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+
+{%for v in e.values%}
+. {%if v.initial.size == 1%}0{%endif%}{{v.initial}} +
+[underline]#**IHO Definition**# :{{v.name}}
+
+{%endfor%}|===
+{%endif%}
+{%endfor%}{%endfor%}{%endfor%}
+{%if g_found == false%}MODEL MISMATCH: directionofSastrugi not found in the EA model{%endif%}
+----

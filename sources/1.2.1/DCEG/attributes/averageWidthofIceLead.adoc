@@ -1,0 +1,14 @@
+[[sec-averageWidthofIceLead]]
+=== Average Width of Ice Lead (or Fracture or Crack)
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "integer"%}
+{%assign g_def = "ICEDVW defines the average width of the lead or fracture or crack"%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+|===
+----

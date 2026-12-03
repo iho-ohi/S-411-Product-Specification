@@ -1,0 +1,26 @@
+[[sec-contamination]]
+=== Contamination
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "enumeration"%}
+{%assign g_def = "IA_PLG describes the degree of contamination (aerial coverage) in thirds based on the Russian national 3-point scale."%}
+{%for p1 in context.packages%}{%for p2 in p1.packages%}{%for e in p2.enums%}
+{%if e.name == "contamination"%}
+{%assign g_found = true%}
+{%if e.values.size != 8%}MODEL MISMATCH {{e.name}}: model {{e.values.size}} vs published 8{%endif%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+
+{%for v in e.values%}
+. {%if v.initial.size == 1%}0{%endif%}{{v.initial}} +
+[underline]#**IHO Definition**# :{{v.name}}
+
+{%endfor%}|===
+{%endif%}
+{%endfor%}{%endfor%}{%endfor%}
+{%if g_found == false%}MODEL MISMATCH: contamination not found in the EA model{%endif%}
+----

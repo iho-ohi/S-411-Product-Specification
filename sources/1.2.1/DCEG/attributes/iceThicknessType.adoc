@@ -1,0 +1,26 @@
+[[sec-iceThicknessType]]
+=== Ice Thickness Type
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "enumeration"%}
+{%assign g_def = "ICETTY indicated whether the thickness of the ice was measured or estimated."%}
+{%for p1 in context.packages%}{%for p2 in p1.packages%}{%for e in p2.enums%}
+{%if e.name == "iceThicknessType"%}
+{%assign g_found = true%}
+{%if e.values.size != 3%}MODEL MISMATCH {{e.name}}: model {{e.values.size}} vs published 3{%endif%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+
+{%for v in e.values%}
+. {%if v.initial.size == 1%}0{%endif%}{{v.initial}} +
+[underline]#**IHO Definition**# :{{v.name}}
+
+{%endfor%}|===
+{%endif%}
+{%endfor%}{%endfor%}{%endfor%}
+{%if g_found == false%}MODEL MISMATCH: iceThicknessType not found in the EA model{%endif%}
+----

@@ -1,0 +1,14 @@
+[[sec-minimumWidthofIceLead]]
+=== Minimum Width of Ice Lead (or Fracture or Crack)
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "integer"%}
+{%assign g_def = "IA_DMW defines the minimum width of the lead or fracture or crack."%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+|===
+----

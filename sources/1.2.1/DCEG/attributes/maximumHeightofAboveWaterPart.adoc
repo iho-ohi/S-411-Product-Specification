@@ -1,0 +1,14 @@
+[[sec-maximumHeightofAboveWaterPart]]
+=== Maximum Height of Above Water Part (iceberg/grounded hummock)
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "integer"%}
+{%assign g_def = "IA_BUF specifies the maximum height of an iceberg above the waterline in meters."%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+|===
+----

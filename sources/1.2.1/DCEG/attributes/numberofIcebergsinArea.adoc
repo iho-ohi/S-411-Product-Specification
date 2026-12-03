@@ -1,0 +1,14 @@
+[[sec-numberofIcebergsinArea]]
+=== Number of Icebergs in Area
+
+[lutaml_ea_uml,../model/S-411_v001.qea]
+----
+{%assign g_type = "integer"%}
+{%assign g_def = "ICEBNM indicates the number of Icebergs within a specified area."%}
+[cols="a",options="headers,unnumbered"]
+|===
+a| [underline]#**IHO Definition** :# {{g_def}}
+
+a| [underline]#**Attribute Type :**# {{g_type}}
+|===
+----
